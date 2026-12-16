@@ -4,25 +4,23 @@ Pilates, yoga ve butik fitness stüdyoları için SaaS: üyeler, ders paketleri,
 
 **Teknoloji:** Next.js 15 (App Router) · Supabase (Postgres + giriş) · Vercel
 
-## Yayına alma (kod bilmeden, yaklaşık 20 dakika)
+## Yayına alma (kod bilmeden, yaklaşık 10 dakika)
 
-### 1. Supabase (veritabanı ve giriş)
-1. [supabase.com](https://supabase.com) adresinde ücretsiz hesap aç, **New project** de. Bölge olarak **Central EU (Frankfurt)** seç, veritabanı şifresini bir yere kaydet.
-2. Sol menüden **SQL Editor** → **New query**. Bu depodaki `supabase/migrations/0001_init.sql` dosyasının tamamını yapıştır ve **Run** de. "Success" görmelisin.
-3. **Project Settings → API** sayfasından `Project URL` ve `anon public` anahtarını kopyala.
-4. **Authentication → URL Configuration**: *Site URL* alanına Vercel adresini yaz (3. adımdan sonra), *Redirect URLs* alanına `https://SENIN-ADRESIN/auth/callback` ekle.
+Veritabanı şeması ilk yayında **otomatik kurulur** (`scripts/migrate.mjs`), SQL kopyalamaya gerek yok.
 
-### 2. Vercel (barındırma)
-1. [vercel.com](https://vercel.com) adresine GitHub hesabınla gir, **Add New → Project** de ve bu depoyu seç.
-2. **Environment Variables** bölümüne şunları ekle:
-   - `NEXT_PUBLIC_SUPABASE_URL` = Supabase Project URL
-   - `NEXT_PUBLIC_SUPABASE_ANON_KEY` = anon public anahtarı
-   - `NEXT_PUBLIC_SITE_URL` = Vercel'in verdiği adres (ör. `https://studyoplan.vercel.app`)
+1. [vercel.com/new](https://vercel.com/new) adresine GitHub hesabınla gir, bu depoyu (**St-dyo-plan**) seç, **Deploy** de. İlk derleme anahtar olmadığı için hata verebilir, sorun değil.
+2. Vercel'de projeyi aç → **Storage** sekmesi → **Create Database** → **Supabase** → bölge **Frankfurt (eu-central-1)** → oluştur ve projeye bağla. Bu adım Supabase hesabını ve tüm anahtarları (`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `POSTGRES_URL_NON_POOLING`) kendiliğinden ekler.
+3. **Settings → Environment Variables** bölümüne iki değer daha ekle:
+   - `NEXT_PUBLIC_SITE_URL` = Vercel'in verdiği adres (ör. `https://st-dyo-plan.vercel.app`)
    - `NEXT_PUBLIC_SUPPORT_EMAIL` = destek e-posta adresin
-3. **Deploy** de. Birkaç dakika sonra site yayında.
+4. **Deployments** sekmesinde son yayının yanındaki **⋯ → Redeploy** de. Derleme kaydında `[migrate] Şema kuruldu.` satırını görmelisin.
+5. Vercel Storage sayfasındaki **Open in Supabase** ile Supabase'e geç → **Authentication → URL Configuration**: *Site URL* = sitenin adresi, *Redirect URLs* = `https://SITENIN-ADRESI/auth/callback`. Kaydet.
 
-### 3. Dene
+### Dene
 Siteyi aç → **14 gün ücretsiz dene** → e-postanı doğrula → stüdyonu oluştur. İkinci bir e-postayla ikinci stüdyo aç ve birinci stüdyonun verilerini göremediğini kontrol et.
+
+### Supabase'i ayrı kurmak istersen
+supabase.com'da proje aç, `supabase/migrations/0001_init.sql` dosyasını **SQL Editor**'de çalıştır, **Project Settings → API**'deki URL ve anon anahtarını Vercel'e `NEXT_PUBLIC_SUPABASE_URL` ve `NEXT_PUBLIC_SUPABASE_ANON_KEY` olarak ekle, sonra 3–5. adımları uygula.
 
 ## Abonelik ve ödeme
 - Yeni stüdyolar 14 gün deneme ile başlar (`studios.trial_ends_at`). Süre dolunca uygulama salt okunur olur.
