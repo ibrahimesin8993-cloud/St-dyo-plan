@@ -1,4 +1,4 @@
-:root{--bg:#f7f4f8;--card:#fff;--ink:#1d1222;--mute:#6d6075;--line:#e6dfea;--plum:#3b1f4a;--plum2:#efe6f4;--acc:#ff6b4a;--ok:#1f7a4d;--bad:#c0392b}
+:root{--font-body:"Inter Variable",Inter;--font-head:Outfit;--bg:#f7f4f8;--card:#fff;--ink:#1d1222;--mute:#6d6075;--line:#e6dfea;--plum:#3b1f4a;--plum2:#efe6f4;--acc:#ff6b4a;--ok:#1f7a4d;--bad:#c0392b}
 @media (prefers-color-scheme:dark){:root{--bg:#140d18;--card:#21172a;--ink:#f2ecf5;--mute:#b3a6ba;--line:#352a3e;--plum2:#2e2138;--ok:#5fd39a;--bad:#ff8a7a}}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--font-body),system-ui,sans-serif}
