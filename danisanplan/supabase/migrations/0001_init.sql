@@ -182,7 +182,7 @@ returns json language sql stable security definer set search_path = public as $$
   select json_build_object(
     'name', c.name, 'profession', c.profession, 'work_days', c.work_days,
     'work_start', c.work_start, 'work_end', c.work_end,
-    'active', (c.paid_until > now() or (c.plan = 'trial' and c.trial_ends_at > now())),
+    'active', coalesce(c.paid_until > now(), false) or (c.plan = 'trial' and c.trial_ends_at > now()),
     'services', coalesce((select json_agg(json_build_object('id', s.id, 'name', s.name, 'minutes', s.minutes, 'price', s.price) order by s.price)
                  from services s where s.clinic_id = c.id and s.active and s.online), '[]'::json))
   from clinics c where c.slug = p_slug and c.booking_enabled;
@@ -207,7 +207,7 @@ begin
   ph := right(regexp_replace(coalesce(p_phone, ''), '[^0-9]', '', 'g'), 10); -- 05xx / +905xx aynı sayılır
   if char_length(trim(coalesce(p_name, ''))) < 2 or char_length(ph) < 10 then return 'eksik'; end if;
   select * into c from clinics where slug = p_slug and booking_enabled;
-  if not found or not (c.paid_until > now() or (c.plan = 'trial' and c.trial_ends_at > now())) then return 'kapali'; end if;
+  if not found or not (coalesce(c.paid_until > now(), false) or (c.plan = 'trial' and c.trial_ends_at > now())) then return 'kapali'; end if;
   select * into s from services where id = p_service and clinic_id = c.id and active and online;
   if not found then return 'eksik'; end if;
   if p_starts < now() + interval '1 hour' or p_starts > now() + interval '60 days' then return 'tarih'; end if;
