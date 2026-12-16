@@ -203,3 +203,8 @@ select ms.*,
   public.membership_used(ms.id) as used,
   coalesce((select sum(p.amount) from payments p where p.membership_id = ms.id), 0) as paid
 from memberships ms;
+
+-- Yeni Supabase projelerinde tablolar API'ye otomatik açılmayabilir: giriş yapmış kullanıcılara
+-- tablo yetkisi ver (hangi satırları görebilecekleri yukarıdaki RLS kurallarıyla sınırlıdır).
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on all tables in schema public to authenticated;

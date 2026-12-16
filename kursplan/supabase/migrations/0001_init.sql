@@ -288,3 +288,8 @@ revoke execute on function public.is_center_user(uuid) from anon;
 revoke execute on function public.check_capacity() from public, anon, authenticated;
 revoke execute on function public.create_center(text, text) from public, anon;
 revoke execute on function public.update_center(uuid, text, text, text, text, boolean) from public, anon;
+
+-- Yeni Supabase projelerinde tablolar API'ye otomatik açılmayabilir: giriş yapmış kullanıcılara
+-- tablo yetkisi ver (hangi satırları görebilecekleri yukarıdaki RLS kurallarıyla sınırlıdır).
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on all tables in schema public to authenticated;

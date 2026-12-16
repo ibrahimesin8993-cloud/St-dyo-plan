@@ -247,3 +247,8 @@ grant execute on function public.public_busy(text, timestamptz, timestamptz) to 
 grant execute on function public.request_appointment(text, uuid, timestamptz, text, text, text, boolean) to anon, authenticated;
 revoke execute on function public.is_clinic_user(uuid) from anon;
 revoke execute on function public.is_clinic_expert(uuid) from anon;
+
+-- Yeni Supabase projelerinde tablolar API'ye otomatik açılmayabilir: giriş yapmış kullanıcılara
+-- tablo yetkisi ver (hangi satırları görebilecekleri yukarıdaki RLS kurallarıyla sınırlıdır).
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on all tables in schema public to authenticated;
