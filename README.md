@@ -1,5 +1,7 @@
 # StüdyoPlan
 
+> **[KuaförPlan](kuaforplan/README.md)**: kuaför ve berberler için personel bazlı randevu, online randevu, prim ve sadakat takibi. Kodu `kuaforplan/` klasöründe.
+>
 > **[KursPlan](kursplan/README.md)**: kurs ve etüt merkezleri, özel ders için öğrenci, yoklama ve taksit takibi. Kodu `kursplan/` klasöründe.
 >
 > Bu depoda ikinci bir ürün de var: **[DanışanPlan](danisanplan/README.md)** (diyetisyen, psikolog, fizyoterapist için danışan takip ve randevu). Kodu `danisanplan/` klasöründe.
