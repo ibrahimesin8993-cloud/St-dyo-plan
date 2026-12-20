@@ -1,5 +1,7 @@
 # StüdyoPlan
 
+> **[ServisPlan](servisplan/README.md)**: oto servis, lastikçi ve oto yıkamalar için plaka ile araç kartı, iş emri (parça + işçilik), teklif onayı ve bakım hatırlatma. Kodu `servisplan/` klasöründe.
+>
 > **[KursPlan](kursplan/README.md)**: kurs ve etüt merkezleri, özel ders için öğrenci, yoklama ve taksit takibi. Kodu `kursplan/` klasöründe.
 >
 > Bu depoda ikinci bir ürün de var: **[DanışanPlan](danisanplan/README.md)** (diyetisyen, psikolog, fizyoterapist için danışan takip ve randevu). Kodu `danisanplan/` klasöründe.
