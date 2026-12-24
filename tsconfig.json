@@ -23,5 +23,5 @@
     }
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
-  "exclude": ["node_modules", "danisanplan", "kursplan", "kuaforplan", "guzellikplan"]
+  "exclude": ["node_modules", "danisanplan", "kursplan", "kuaforplan", "guzellikplan", "vetplan"]
 }
