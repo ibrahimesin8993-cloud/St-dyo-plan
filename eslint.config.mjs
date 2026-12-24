@@ -20,6 +20,7 @@ const eslintConfig = [
       "guzellikplan/**",
       "vetplan/**",
       "servisplan/**",
+      "sahaplan/**",
       ".next/**",
       "out/**",
       "build/**",
