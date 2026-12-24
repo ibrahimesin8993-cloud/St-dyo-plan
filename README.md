@@ -1,12 +1,19 @@
 # StüdyoPlan
 
 > **[KuaförPlan](kuaforplan/README.md)**: kuaför ve berberler için personel bazlı randevu, online randevu, prim ve sadakat takibi. Kodu `kuaforplan/` klasöründe.
+>
 > **[GüzellikPlan](guzellikplan/README.md)**: güzellik merkezi, lazer epilasyon ve cilt bakım salonları için oda / cihaz takvimi, seans paketleri ve online randevu. Kodu `guzellikplan/` klasöründe.
+>
 > **[VetPlan](vetplan/README.md)**: veteriner klinikleri ve pet kuaförler için hayvan kartı, aşı takvimi ve hatırlatma, muayene notu. Kodu `vetplan/` klasöründe.
+>
 > **[ServisPlan](servisplan/README.md)**: oto servis, lastikçi ve oto yıkamalar için plaka ile araç kartı, iş emri (parça + işçilik), teklif onayı ve bakım hatırlatma. Kodu `servisplan/` klasöründe.
+>
 > **[SahaPlan](sahaplan/README.md)**: halı saha, tenis ve padel kortları için saatlik saha rezervasyonu, abonman takımlar ve kapora takibi. Kodu `sahaplan/` klasöründe.
+>
 > **[SürücüPlan](surucuplan/README.md)**: sürücü kursları için kursiyer dosyası, direksiyon dersi takvimi, sınav ve taksit takibi. Kodu `surucuplan/` klasöründe.
+>
 > **[KreşPlan](kresplan/README.md)**: anaokulu, kreş ve gündüz bakımevleri için çocuk-veli kartı, yoklama, aidat ve duyuru takibi. Kodu `kresplan/` klasöründe.
+>
 > **[EmlakPlan](emlakplan/README.md)**: emlak ofisleri için portföy, müşteri talebi, eşleştirme ve gösterim takibi. Kodu `emlakplan/` klasöründe.
 >
 > **[KursPlan](kursplan/README.md)**: kurs ve etüt merkezleri, özel ders için öğrenci, yoklama ve taksit takibi. Kodu `kursplan/` klasöründe.
