@@ -17,6 +17,7 @@ const eslintConfig = [
       "danisanplan/**",
       "kursplan/**",
       "kuaforplan/**",
+      "guzellikplan/**",
       ".next/**",
       "out/**",
       "build/**",

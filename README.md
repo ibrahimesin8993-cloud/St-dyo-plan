@@ -1,6 +1,7 @@
 # StüdyoPlan
 
 > **[KuaförPlan](kuaforplan/README.md)**: kuaför ve berberler için personel bazlı randevu, online randevu, prim ve sadakat takibi. Kodu `kuaforplan/` klasöründe.
+> **[GüzellikPlan](guzellikplan/README.md)**: güzellik merkezi, lazer epilasyon ve cilt bakım salonları için oda / cihaz takvimi, seans paketleri ve online randevu. Kodu `guzellikplan/` klasöründe.
 >
 > **[KursPlan](kursplan/README.md)**: kurs ve etüt merkezleri, özel ders için öğrenci, yoklama ve taksit takibi. Kodu `kursplan/` klasöründe.
 >
