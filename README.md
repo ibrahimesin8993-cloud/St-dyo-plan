@@ -3,6 +3,7 @@
 > **[KuaförPlan](kuaforplan/README.md)**: kuaför ve berberler için personel bazlı randevu, online randevu, prim ve sadakat takibi. Kodu `kuaforplan/` klasöründe.
 > **[GüzellikPlan](guzellikplan/README.md)**: güzellik merkezi, lazer epilasyon ve cilt bakım salonları için oda / cihaz takvimi, seans paketleri ve online randevu. Kodu `guzellikplan/` klasöründe.
 > **[VetPlan](vetplan/README.md)**: veteriner klinikleri ve pet kuaförler için hayvan kartı, aşı takvimi ve hatırlatma, muayene notu. Kodu `vetplan/` klasöründe.
+> **[ServisPlan](servisplan/README.md)**: oto servis, lastikçi ve oto yıkamalar için plaka ile araç kartı, iş emri (parça + işçilik), teklif onayı ve bakım hatırlatma. Kodu `servisplan/` klasöründe.
 >
 > **[KursPlan](kursplan/README.md)**: kurs ve etüt merkezleri, özel ders için öğrenci, yoklama ve taksit takibi. Kodu `kursplan/` klasöründe.
 >
