@@ -2,6 +2,8 @@
 
 > **[KursPlan](kursplan/README.md)**: kurs ve etüt merkezleri, özel ders için öğrenci, yoklama ve taksit takibi. Kodu `kursplan/` klasöründe.
 >
+> **[MasaPlan](masaplan/README.md)**: restoran, kafe ve meyhaneler için masa planı, online rezervasyon ve gelmeyen misafir takibi. Kodu `masaplan/` klasöründe.
+>
 > Bu depoda ikinci bir ürün de var: **[DanışanPlan](danisanplan/README.md)** (diyetisyen, psikolog, fizyoterapist için danışan takip ve randevu). Kodu `danisanplan/` klasöründe.
 
 Pilates, yoga ve butik fitness stüdyoları için SaaS: üyeler, ders paketleri, haftalık program, rezervasyon ve bekleme listesi, ödeme ve borç takibi. Her stüdyo kendi hesabıyla kaydolur, verisi diğer stüdyolardan ayrı tutulur (Supabase Row Level Security).
