@@ -1,0 +1,127 @@
+:root{--font-body:"Inter Variable",Inter;--font-head:"Gabarito Variable";--bg:#f3f7f8;--card:#fff;--ink:#10262e;--mute:#4d6470;--line:#d6e2e6;--brand:#0b4a5c;--brand2:#e0eef2;--acc:#ffb8d6;--onacc:#3f0a25;--link:#0b6783;--ok:#17704a;--bad:#b3261e}
+@media (prefers-color-scheme:dark){:root{--bg:#09161b;--card:#102229;--ink:#e6f1f4;--mute:#9db4bd;--line:#213a44;--brand:#0a3a49;--brand2:#17323c;--link:#7ccfe6;--ok:#63d3a0;--bad:#ff8f86}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--font-body),system-ui,sans-serif}
+h1,h2,h3{font-family:var(--font-head),serif;font-weight:600;line-height:1.15;margin:0;overflow-wrap:anywhere}
+a{color:var(--link)}
+.wrap{max-width:1240px;margin:auto;padding:0 16px}
+header.bar{background:var(--brand);color:#fff}
+header.bar .top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:16px 0 0}
+.logo{font:600 26px var(--font-head),serif;color:#fff;text-decoration:none}.logo b{color:var(--acc);font-weight:600}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;padding-top:12px}
+nav.tabs a{flex:none;color:#fff;opacity:.8;text-decoration:none;padding:10px 14px;border-radius:10px 10px 0 0;font-weight:500;white-space:nowrap}
+nav.tabs a:hover{opacity:1;background:#ffffff14}
+main.wrap{padding:20px 16px 60px}
+.note{background:var(--brand2);border-radius:10px;padding:10px 14px;font-size:14px;margin-bottom:16px}
+.note.warn{background:#fff0c2;color:#5f4200}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi span{font-size:13px;color:var(--mute)}.kpi b{display:block;font:600 30px var(--font-head),serif}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
+.box h2{font-size:19px;margin-bottom:10px}
+button,.btn{font:500 15px var(--font-body),sans-serif;border:0;border-radius:10px;padding:10px 16px;min-height:44px;cursor:pointer;background:var(--acc);color:var(--onacc);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.ghost{background:var(--brand2);color:var(--ink)}
+.link{background:none;color:var(--link);padding:6px 8px;min-height:36px}
+.danger{background:none;color:var(--bad);padding:6px 8px;min-height:36px}
+input,select,textarea{font:16px var(--font-body),sans-serif;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%;min-height:44px}
+label{display:block;font-size:14px;color:var(--mute);margin-bottom:10px}
+label>input,label>select{margin-top:4px}
+form.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;align-items:end}
+form.grid label{margin:0}
+details.add{margin-bottom:16px}details.add>summary{list-style:none;cursor:pointer;display:inline-flex}
+details.add>summary::-webkit-details-marker{display:none}
+details.add[open]>summary{margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:15px}th{text-align:left;font-weight:500;color:var(--mute);font-size:13px}
+td,th{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.scroll{overflow-x:auto}
+.list{list-style:none;margin:0;padding:0}.list li{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;white-space:nowrap;font-size:12px;padding:2px 8px;border-radius:99px;background:var(--brand2)}
+.tag.w{background:#ffe9ad;color:#5f4200}.tag.r{color:var(--bad)}.tag.g{color:var(--ok)}
+.meter{height:6px;border-radius:9px;background:var(--brand2);margin-top:8px;overflow:hidden}.meter i{display:block;height:100%;background:var(--acc)}
+.muted{color:var(--mute);font-size:14px}
+.inline{display:inline}
+.auth{max-width:420px;margin:8vh auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.auth h1{font-size:28px;margin-bottom:6px}
+.err{color:var(--bad);font-size:14px}
+/* tanıtım sayfası */
+.hero{background:var(--brand);color:#fff;padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin-bottom:16px}
+.hero p{font-size:18px;opacity:.9;max-width:34em}
+.mock{background:#fff;color:#14231f;border-radius:16px;padding:16px;box-shadow:0 20px 60px #0005}
+.mock .r{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #eee;font-size:14px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin:40px 0}
+.feat div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.feat h3{font-size:18px;margin-bottom:6px}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-bottom:40px}
+.price div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.price div.hl{border:2px solid var(--link)}
+.price b{display:block;font:600 34px var(--font-head),serif;margin:8px 0}
+footer{border-top:1px solid var(--line);padding:24px 0;font-size:14px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}}
+/* PansiyonPlan ekleri */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chips a{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:8px 14px;text-decoration:none;color:var(--ink);font-size:14px}
+.chips a.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.wa{background:#157f43;color:#fff}
+.check{display:flex;gap:8px;align-items:flex-start}.check input{width:20px;min-height:20px;margin-top:2px;flex:none}
+textarea{min-height:80px;resize:vertical}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0 12px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.box.alert{border-color:var(--bad)}
+main h1{font-size:28px}h1 .muted,h2 .muted{font:400 15px var(--font-body),sans-serif}
+.small{min-height:36px;padding:6px 12px;font-size:14px}
+.more{cursor:pointer;color:var(--link);padding:8px 0;font-size:15px}
+.line{border-bottom:1px solid var(--line);padding:10px 0}.line summary{cursor:pointer}
+.list li.sum{font-size:18px;border-bottom:0}
+.btns.out{align-items:end;margin-top:12px}
+.doc{font-size:14px}.copy{background:var(--brand2);color:var(--ink);min-height:32px;padding:2px 10px;font-size:15px;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+/* oda takvimi: satır = oda, sütun = gün */
+.plan{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+.plan .in{min-width:1080px;position:relative}
+.plan .ln{display:grid;grid-template-columns:118px 1fr;border-top:1px solid var(--line)}
+.plan .ln:first-child{border-top:0}
+.plan .nm{padding:8px 10px;font-weight:600;font-size:14px;line-height:1.3;position:sticky;left:0;background:var(--card);z-index:3;border-right:1px solid var(--line);overflow-wrap:anywhere}
+.plan .nm small{display:block;font-weight:400;color:var(--mute);font-size:12px}
+.plan .area{padding:6px 10px;font-size:13px;color:var(--mute);background:var(--brand2);border-top:1px solid var(--line)}.plan .area span{position:sticky;left:10px}
+.plan .tr,.plan .hd{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:1fr}
+.plan .tr{min-height:54px}
+.plan .cell{border-left:1px solid var(--line);min-height:54px}.plan .cell:first-child{border-left:0}.plan .cell:hover{background:var(--brand2)}
+.plan .cell.today{background:color-mix(in srgb,var(--acc) 28%,transparent)}
+.plan .hd div{border-left:1px solid var(--line);padding:6px 2px;font-size:12px;color:var(--mute);text-align:center;font-variant-numeric:tabular-nums;line-height:1.3}.plan .hd div:first-child{border-left:0}
+.plan .hd b{display:block;font-size:15px;color:var(--ink)}.plan .hd small{display:block;min-height:16px;font-size:12px}
+.plan .hd .we{background:var(--brand2)}.plan .hd .sz{box-shadow:inset 0 3px 0 var(--link)}.plan .hd .today{background:var(--acc);color:var(--onacc)}.plan .hd .today b{color:var(--onacc)}
+.bar-r{position:absolute;top:6px;bottom:6px;border-radius:8px;padding:3px 7px;font-size:12px;line-height:1.3;text-decoration:none;overflow:hidden;white-space:nowrap;background:var(--brand);color:#fff;z-index:1}
+.bar-r b,.bar-r span{display:block;overflow:hidden;text-overflow:ellipsis}.bar-r b{font-size:13px}
+.bar-r.talep,.legend .talep{background:#ffe9ad;color:#4c3500;box-shadow:inset 0 0 0 1px #a87900}
+.bar-r.iceride,.legend .iceride{background:#8fdcc0;color:#07301f}
+.bar-r.cikti,.legend .cikti{background:var(--brand2);color:var(--mute)}
+.bar-r.kapali,.legend .kapali{background:repeating-linear-gradient(135deg,var(--line) 0 6px,var(--card) 6px 12px);color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;font-size:13px}.legend span{padding:3px 10px;border-radius:6px}.legend .onayli{background:var(--brand);color:#fff}
+/* form: oda seçimi */
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}
+.pick label{margin:0;border:1px solid var(--line);border-radius:10px;padding:8px 12px;color:var(--ink);cursor:pointer;display:flex;gap:6px;align-items:center;min-height:44px}
+.pick input{width:18px;min-height:18px;margin:0;flex:none}
+.pick label.sel{border-color:var(--link);background:var(--brand2)}.pick label.off{opacity:.5;text-decoration:line-through;cursor:not-allowed}
+/* online sayfa: oda teklifleri */
+.dates{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))!important}
+.offers{display:grid;gap:10px}
+.offers a{display:flex;justify-content:space-between;gap:12px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.offers a:hover{background:var(--brand2)}.offers a.on{border:2px solid var(--link);background:var(--brand2);padding:13px 15px}
+.offers b{display:block;font-size:17px}.offers small{display:block;font-size:14px;color:var(--mute)}.offers .p{text-align:right;flex:none;font-variant-numeric:tabular-nums}
+/* satır sonundaki düğmeler sıkışmaz, metin kısalır */
+.list li>form,.list li>.btn,.list li>.btns{flex:none}.list li button,.list li .btn{white-space:nowrap}
+.list li{flex-wrap:wrap}.list li>span:first-child{flex:1 1 200px}.list li>.btns{max-width:100%}
+@media(max-width:700px){.list li>.btns{flex:initial}.tag{white-space:normal}}
+/* tanıtım: oda takvimi */
+.mock .plan{margin:10px 0 0;border-color:#d6e2e6;background:#fff}.mock .plan .in{min-width:0}
+.mock .ln{grid-template-columns:64px 1fr!important;border-color:#d6e2e6!important}.mock .nm{background:#fff;color:#10262e;border-color:#d6e2e6;padding:10px 8px}
+.mock .tr{min-height:44px}.mock .hd div{border:0;color:#4d6470}.mock .bar-r{display:flex;align-items:center}
+.mock .bar-r.onayli{background:#0b4a5c}
+/* rakamlar gövde yazı tipiyle, sabit genişlikte */
+.kpi b,.price b{font-family:var(--font-body),sans-serif;font-weight:650;font-variant-numeric:tabular-nums}
+.price b .muted{font-weight:400}
+.grid2{align-items:start}

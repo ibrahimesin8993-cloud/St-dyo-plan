@@ -14,6 +14,7 @@ const eslintConfig = [
   {
     ignores: [
       "node_modules/**",
+      "pansiyonplan/**",
       "danisanplan/**",
       "kursplan/**",
       ".next/**",
