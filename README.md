@@ -1,5 +1,7 @@
 # StüdyoPlan
 
+> **[UstaPlan](ustaplan/README.md)**: tesisat, klima, elektrik ve tadilat firmaları için teklif, iş emri, saha ekibi takvimi, malzeme ve garanti takibi. Kodu `ustaplan/` klasöründe.
+>
 > **[KursPlan](kursplan/README.md)**: kurs ve etüt merkezleri, özel ders için öğrenci, yoklama ve taksit takibi. Kodu `kursplan/` klasöründe.
 >
 > Bu depoda ikinci bir ürün de var: **[DanışanPlan](danisanplan/README.md)** (diyetisyen, psikolog, fizyoterapist için danışan takip ve randevu). Kodu `danisanplan/` klasöründe.
