@@ -16,6 +16,7 @@ const eslintConfig = [
       "node_modules/**",
       "danisanplan/**",
       "kursplan/**",
+      "muhasebeplan/**",
       ".next/**",
       "out/**",
       "build/**",
